@@ -37,6 +37,20 @@ window.RESOURCES = [
     ],
   },
   {
+    id: "hi-003",
+    title: "How to Debug Code With AI (Beginner Guide)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-003.jpg",
+    blurb: "The debugging checklist, bug report prompts and safety rules from the video, so the AI fixes the cause and not just the error.",
+    files: [
+      { id: "ai-debugging-checklist", name: "AI debugging checklist", desc: "Seven steps from broken code to a fix you understand. Keep it open next to your code.", href: "files/hi-003/ai-debugging-checklist.pdf" },
+      { id: "bug-report-prompt", name: "Bug report prompt template", desc: "Fill-in prompts for chat apps and coding agents, with a real filled example.", href: "files/hi-003/bug-report-prompt.pdf" },
+      { id: "fresh-chat-reset", name: "Fresh chat reset prompt", desc: "Two failed fixes? Save what you learned and start clean.", href: "files/hi-003/fresh-chat-reset.pdf" },
+      { id: "read-a-python-traceback", name: "How to read a Python traceback", desc: "Find what broke and where in 10 seconds, plus 11 common errors and what to check.", href: "files/hi-003/read-a-python-traceback.pdf" },
+      { id: "safe-debugging-rules", name: "Safe debugging rules", desc: "An undo point before the AI edits, and keeping your keys out of the chat.", href: "files/hi-003/safe-debugging-rules.pdf" },
+    ],
+  },
+  {
     id: "hi-002",
     title: "How to Prompt AI for Coding: Bad vs Good Prompts",
     video: "https://youtu.be/P5VPAlgjgWo",
