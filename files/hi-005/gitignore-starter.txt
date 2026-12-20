@@ -1,0 +1,50 @@
+# .gitignore starter, free from Halogenius Ideas (youtube.com/@halogenius-ideas)
+#
+# HOW TO USE
+# 1. Rename this file to .gitignore (with the dot at the start, and no .txt at the end).
+# 2. Put it in the top folder of your project, next to the .git folder.
+# 3. Commit it: git add .gitignore && git commit -m "Add gitignore"
+#
+# Git skips every file or folder that matches a line below.
+# A line ending in / means a folder. * means "anything".
+#
+# Already committed a file that should be ignored? Ignoring it now is not enough.
+# Untrack it first (the file stays on your computer):
+#   git rm --cached <file>
+#   git commit -m "Stop tracking <file>"
+# If that file held a password or key, change or revoke the key too:
+# it is still in your history.
+#
+# Delete the sections you don't need. Based on github.com/github/gitignore (CC0).
+
+# Secrets: passwords, API keys, private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# JavaScript and Node
+node_modules/
+npm-debug.log*
+
+# Build output and logs
+dist/
+build/
+*.log

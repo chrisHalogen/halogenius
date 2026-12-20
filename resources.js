@@ -11,6 +11,20 @@ window.SITE = {
 
 window.RESOURCES = [
   {
+    id: "hi-005",
+    title: "Git Branching, Merging and Undo Explained (Beginner Guide)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-005.jpg",
+    blurb: "The Git cheat sheet, the undo flowchart and a first-repo walkthrough from the video, plus a ready .gitignore.",
+    files: [
+      { id: "git-cheat-sheet", name: "Git cheat sheet", desc: "Every command from the video, and the picture behind it.", href: "files/hi-005/git-cheat-sheet.pdf" },
+      { id: "undo-anything", name: "Undo anything in Git", desc: "A flowchart: answer the questions, get the right undo command.", href: "files/hi-005/undo-anything.pdf" },
+      { id: "first-repo", name: "Your first repo, step by step", desc: "From an empty folder to GitHub, with what you should see after each step.", href: "files/hi-005/first-repo-step-by-step.pdf" },
+      { id: "commit-messages", name: "Commit message guide", desc: "The rule, bad vs good examples, and Conventional Commits.", href: "files/hi-005/commit-message-guide.pdf" },
+      { id: "gitignore-starter", name: ".gitignore starter", desc: "Rename it to .gitignore and drop it in your project folder.", href: "files/hi-005/gitignore-starter.txt" },
+    ],
+  },
+  {
     id: "hi-002",
     title: "How to Prompt AI for Coding: Bad vs Good Prompts",
     video: "", // YouTube link once the video is live
