@@ -13,22 +13,52 @@ document.querySelectorAll("[data-youtube]").forEach((a) => (a.href = SITE.youtub
 document.querySelectorAll("[data-facebook]").forEach((a) => (SITE.facebook ? (a.href = SITE.facebook) : a.remove()));
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Resource groups
+// Resource groups: one <details> per video. Same name = only one open at a time (native accordion).
+const PER_PAGE = 5;
 const list = document.getElementById("groups");
-for (const g of RESOURCES) {
+const pager = document.getElementById("pager");
+const pages = Math.max(1, Math.ceil(RESOURCES.length / PER_PAGE));
+
+function card(g) {
   const files = el("ul", { class: "files" });
   for (const f of g.files) {
     const a = el("a", { class: "btn small", href: f.href, download: "", "data-count": `${g.id}--${f.id}` }, "Download");
     files.append(el("li", {}, el("div", {}, el("strong", {}, f.name), el("p", {}, f.desc)), a));
   }
-  const head = el("div", { class: "group-head" },
+  const head = el("summary", { class: "group-head" },
     el("img", { src: g.thumb, alt: "", width: "320", height: "180", loading: "lazy" }),
     el("div", {}, el("h3", {}, g.title), el("p", {}, g.blurb),
-      g.video ? el("a", { class: "watch", href: g.video, ...ext }, "Watch the video") : ""));
-  list.append(el("article", { class: "group", id: g.id }, head, files));
+      el("span", { class: "count" }, `${g.files.length} free file${g.files.length === 1 ? "" : "s"}`)));
+  const body = el("div", { class: "group-body" },
+    g.video ? el("a", { class: "watch", href: g.video, ...ext }, "Watch the video") : "", files);
+  return el("details", { class: "group", id: g.id, name: "video" }, head, body);
 }
-// The QR link opens /#hi-002: scroll after the groups exist.
-if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+
+function show(page, openId) {
+  page = Math.min(Math.max(1, page), pages);
+  list.replaceChildren(...RESOURCES.slice((page - 1) * PER_PAGE, page * PER_PAGE).map(card));
+  const open = (openId && document.getElementById(openId)) || list.firstElementChild;
+  if (open) open.open = true;
+  pager.replaceChildren();
+  if (pages > 1) {
+    for (let p = 1; p <= pages; p++) {
+      const b = el("button", { type: "button", "aria-label": `Page ${p}` }, String(p));
+      if (p === page) b.setAttribute("aria-current", "page");
+      b.onclick = () => { history.replaceState(null, "", location.pathname); show(p); list.scrollIntoView(); };
+      pager.append(b);
+    }
+  }
+  return open;
+}
+
+// #hi-002 opens the page that holds that video, with its card open.
+function fromHash() {
+  const i = RESOURCES.findIndex((g) => g.id === location.hash.slice(1));
+  if (i < 0) return show(1);
+  show(Math.floor(i / PER_PAGE) + 1, RESOURCES[i].id)?.scrollIntoView();
+}
+fromHash();
+addEventListener("hashchange", fromHash);
 
 // Download counter: one Firestore doc per file, count +1 per click. Rules allow nothing else.
 if (SITE.firebase.apiKey) {
