@@ -14,7 +14,7 @@ window.RESOURCES = [
     id: "hi-006",
     title: "What Is an MCP Server? MCP Explained for Beginners",
     video: "", // YouTube link once the video is live
-    thumb: "assets/og.jpg", // swap for assets/hi-006.jpg when the thumbnail is made
+    thumb: "assets/hi-006.jpg",
     blurb: "The MCP picture from the video, how to add a server safely in each AI tool, and your first MCP server in Python.",
     files: [
       { id: "mcp-explained", name: "MCP explained", desc: "Host, client, server, the five steps, and MCP vs API vs skills on two pages.", href: "files/hi-006/mcp-explained.pdf" },
