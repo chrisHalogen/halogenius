@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Download counters: anyone can add exactly 1 to a counter. Nobody can read, delete or write anything else.
+    // ponytail: ids are only pattern-checked, so a stranger could create junk counters; harmless, delete them in the console.
+    match /downloads/{fileId} {
+      allow create: if fileId.matches('^[a-z0-9-]{1,80}$')
+                    && request.resource.data.keys().hasOnly(['count'])
+                    && request.resource.data.count == 1;
+      allow update: if request.resource.data.keys().hasOnly(['count'])
+                    && request.resource.data.count == resource.data.count + 1;
+    }
+  }
+}

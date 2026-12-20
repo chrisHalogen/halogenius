@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com; connect-src https://firestore.googleapis.com; img-src 'self' data:; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Halogenius Ideas: Free Resources</title>
+<meta name="description" content="Free coding resources from the Halogenius Ideas YouTube channel: prompt templates, checklists and cheat sheets that go with the videos.">
+<meta property="og:title" content="Halogenius Ideas: Free Resources">
+<meta property="og:description" content="Free templates and cheat sheets from the videos. Download them, and support the channel if they help.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="resources.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <img class="logo" src="assets/logo.png" alt="Halogenius Ideas" width="180" height="65">
+      <h1>Free resources to <span class="flame">learn and code faster</span></h1>
+      <p class="lead">Templates, checklists and cheat sheets that go with the videos. Free to download, no sign-up.</p>
+      <p class="hand">You watched to the end. These are for you.</p>
+      <div class="actions">
+        <a class="btn" href="#resources">Get the free files</a>
+        <a class="btn ghost" href="#support">Support the channel</a>
+      </div>
+    </div>
+    <img class="avatar" src="assets/avatar.webp" alt="" width="560" height="558">
+  </div>
+</header>
+
+<main>
+  <section id="resources" class="wrap">
+    <h2>Resources by video</h2>
+    <p class="muted">Each video's files are grouped together. Newest first.</p>
+    <div id="groups"></div>
+  </section>
+
+  <section id="support" class="wrap support">
+    <h2>Support <span class="flame">Halogenius Ideas</span></h2>
+    <p>The videos and these files are free, and they'll stay free. If something here helped you, you can support the channel with any amount you like. It pays for the tools, research and hours behind each new video.</p>
+    <a class="btn" data-paystack rel="noopener" target="_blank">Support with any amount</a>
+    <p class="muted small">Payments are handled securely by Paystack. This site never sees your card details.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <a data-youtube rel="noopener" target="_blank">YouTube</a>
+  <a data-facebook rel="noopener" target="_blank">Facebook</a>
+  <span class="muted">&copy; <span id="year"></span> Halogenius Ideas</span>
+</footer>
+</body>
+</html>
