@@ -27,7 +27,7 @@ window.RESOURCES = [
   {
     id: "hi-002",
     title: "How to Prompt AI for Coding: Bad vs Good Prompts",
-    video: "", // YouTube link once the video is live
+    video: "https://youtu.be/P5VPAlgjgWo",
     thumb: "assets/hi-002.jpg",
     blurb: "The templates and checklists from the video, ready to copy into ChatGPT, Copilot, Codex or Claude Code.",
     files: [
