@@ -11,6 +11,18 @@ window.SITE = {
 
 window.RESOURCES = [
   {
+    id: "hi-006",
+    title: "What Is an MCP Server? MCP Explained for Beginners",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/og.jpg", // swap for assets/hi-006.jpg when the thumbnail is made
+    blurb: "The MCP picture from the video, how to add a server safely in each AI tool, and your first MCP server in Python.",
+    files: [
+      { id: "mcp-explained", name: "MCP explained", desc: "Host, client, server, the five steps, and MCP vs API vs skills on two pages.", href: "files/hi-006/mcp-explained.pdf" },
+      { id: "add-mcp-server-safely", name: "Add an MCP server safely", desc: "A safety checklist, then the exact steps for Claude Code, Codex, VS Code and more.", href: "files/hi-006/add-an-mcp-server-safely.pdf" },
+      { id: "first-mcp-server", name: "Your first MCP server", desc: "A to-do list server in Python, tested in MCP Inspector and added to Claude Code.", href: "files/hi-006/your-first-mcp-server.pdf" },
+    ],
+  },
+  {
     id: "hi-005",
     title: "Git Branching, Merging and Undo Explained (Beginner Guide)",
     video: "", // YouTube link once the video is live
