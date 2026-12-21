@@ -13,7 +13,7 @@ window.RESOURCES = [
   {
     id: "hi-006",
     title: "What Is an MCP Server? MCP Explained for Beginners",
-    video: "https://youtu.be/zNq_aia39Gs",
+    video: "", // YouTube link once the video is live
     thumb: "assets/hi-006.jpg",
     blurb: "The MCP picture from the video, how to add a server safely in each AI tool, and your first MCP server in Python.",
     files: [
@@ -25,7 +25,7 @@ window.RESOURCES = [
   {
     id: "hi-005",
     title: "Git Branching, Merging and Undo Explained (Beginner Guide)",
-    video: "https://youtu.be/zNq_aia39Gs",
+    video: "", // YouTube link once the video is live
     thumb: "assets/hi-005.jpg",
     blurb: "The Git cheat sheet, the undo flowchart and a first-repo walkthrough from the video, plus a ready .gitignore.",
     files: [
