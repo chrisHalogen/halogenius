@@ -25,7 +25,7 @@ window.RESOURCES = [
   {
     id: "hi-005",
     title: "Git Branching, Merging and Undo Explained (Beginner Guide)",
-    video: "", // YouTube link once the video is live
+    video: "https://youtu.be/Hn24JncULis",
     thumb: "assets/hi-005.jpg",
     blurb: "The Git cheat sheet, the undo flowchart and a first-repo walkthrough from the video, plus a ready .gitignore.",
     files: [
