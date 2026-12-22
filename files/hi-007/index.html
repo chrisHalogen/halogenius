@@ -1,0 +1,36 @@
+<meta name="viewport" content="width=device-width">
+<title>Countdown</title>
+<h1>New Year in</h1>
+<p id="time">...</p>
+<style>
+body {
+  background: #0b1d3a;
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+}
+#time {
+  font-size: 40px;
+  color: gold;
+}
+</style>
+<script>
+// Change this date to count down to anything
+const end = new Date("2027-01-01T00:00:00");
+const box = document.getElementById("time");
+function tick() {
+  const left = end - new Date();
+  if (left <= 0) {
+    box.textContent = "Happy New Year!";
+    return;
+  }
+  const d = Math.floor(left / 86400000);
+  const h = Math.floor(left / 3600000) % 24;
+  const m = Math.floor(left / 60000) % 60;
+  const s = Math.floor(left / 1000) % 60;
+  box.textContent =
+    d + "d " + h + "h " + m + "m " + s + "s";
+}
+tick();
+setInterval(tick, 1000);
+</script>

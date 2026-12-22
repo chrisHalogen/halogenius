@@ -11,6 +11,26 @@ window.SITE = {
 
 window.RESOURCES = [
   {
+    id: "hi-008",
+    title: "Python Christmas Tree With Blinking Lights on Your Phone",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/og.jpg", // swap for assets/hi-008.jpg once the thumbnail is made
+    blurb: "The finished tree.py from the video. Stuck on a line? Download it, then run it in Termux with: python tree.py",
+    files: [
+      { id: "tree-py", name: "tree.py", desc: "The whole Christmas tree script, ready to run in Termux. Stop it with Ctrl+C.", href: "files/hi-008/tree.py" },
+    ],
+  },
+  {
+    id: "hi-007",
+    title: "Countdown Timer Web Page on Your Android Phone",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/og.jpg", // swap for assets/hi-007.jpg once the thumbnail is made
+    blurb: "The finished countdown page from the video. Stuck on a line? Download it and open it in Acode.",
+    files: [
+      { id: "index-html", name: "index.html", desc: "The whole countdown page: HTML, CSS and JavaScript in one file. Change the date line to count down to anything.", href: "files/hi-007/index.html" },
+    ],
+  },
+  {
     id: "hi-006",
     title: "What Is an MCP Server? MCP Explained for Beginners",
     video: "", // YouTube link once the video is live
