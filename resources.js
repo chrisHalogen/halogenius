@@ -15,7 +15,7 @@ window.RESOURCES = [
     title: "Countdown to Any Date on Your iPhone",
     video: "", // YouTube link once the video is live
     thumb: "assets/hi-010.jpg",
-    blurb: "The finished countdown page from the video. Stuck on a line? Open it, copy all of it, paste it into the W3Schools Tryit editor in Safari, and tap Run.",
+    blurb: "The finished countdown page from the video. Stuck on a line? Download it and check your code against it, line by line.",
     files: [
       { id: "index-html", name: "index.html", desc: "The whole page: HTML, CSS and JavaScript in one file. Pick a date, tap Start, and it counts down.", href: "files/hi-010/index.html" },
     ],
