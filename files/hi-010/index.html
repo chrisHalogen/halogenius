@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My countdown</title>
+<style>
+body {
+  background: #3b1f5c;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+input, button {
+  font-size: 20px;
+  padding: 8px;
+}
+#left {
+  font-size: 28px;
+  color: #ffd166;
+}
+</style>
+</head>
+<body>
+<h1>Count down to...</h1>
+<input type="date" id="day">
+<button onclick="start()">Start</button>
+<p id="left">Pick a date</p>
+<script>
+let end = null;
+function start() {
+  end = new Date(document.getElementById("day").value + "T00:00:00");
+}
+function tick() {
+  if (end === null) return;
+  const ms = end - new Date();
+  if (ms < 0) {
+    document.getElementById("left").textContent = "That day has come!";
+    return;
+  }
+  const d = Math.floor(ms / 86400000);
+  const h = Math.floor(ms / 3600000) % 24;
+  const m = Math.floor(ms / 60000) % 60;
+  const s = Math.floor(ms / 1000) % 60;
+  document.getElementById("left").textContent = d + " days " + h + "h " + m + "m " + s + "s";
+}
+setInterval(tick, 1000);
+</script>
+</body>
+</html>

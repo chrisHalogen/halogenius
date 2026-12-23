@@ -11,6 +11,26 @@ window.SITE = {
 
 window.RESOURCES = [
   {
+    id: "hi-010",
+    title: "Countdown to Any Date on Your iPhone",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-010.jpg",
+    blurb: "The finished countdown page from the video. Stuck on a line? Open it, copy all of it, paste it into the W3Schools Tryit editor in Safari, and tap Run.",
+    files: [
+      { id: "index-html", name: "index.html", desc: "The whole page: HTML, CSS and JavaScript in one file. Pick a date, tap Start, and it counts down.", href: "files/hi-010/index.html" },
+    ],
+  },
+  {
+    id: "hi-009",
+    title: "Python Christmas Card on Your iPhone",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-009.jpg",
+    blurb: "The finished card.py from the video. Stuck on a line? Download it, then run it in iSH with: python3 card.py",
+    files: [
+      { id: "card-py", name: "card.py", desc: "The whole Christmas card script, ready to run in iSH. Stop it with Ctrl+C.", href: "files/hi-009/card.py" },
+    ],
+  },
+  {
     id: "hi-008",
     title: "Python Christmas Tree With Blinking Lights on Your Phone",
     video: "", // YouTube link once the video is live
