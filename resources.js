@@ -22,32 +22,32 @@ window.RESOURCES = [
   },
   {
     id: "hi-009",
-    title: "Python Christmas Card on Your iPhone",
+    title: "Countdown Timer Web Page on Your Android Phone",
     video: "", // YouTube link once the video is live
     thumb: "assets/hi-009.jpg",
-    blurb: "The finished card.py from the video. Stuck on a line? Download it, then run it in iSH with: python3 card.py",
+    blurb: "The finished countdown page from the video. Stuck on a line? Download it and open it in Acode.",
     files: [
-      { id: "card-py", name: "card.py", desc: "The whole Christmas card script, ready to run in iSH. Stop it with Ctrl+C.", href: "files/hi-009/card.py" },
+      { id: "index-html", name: "index.html", desc: "The whole countdown page: HTML, CSS and JavaScript in one file. Change the date line to count down to anything.", href: "files/hi-009/index.html" },
     ],
   },
   {
     id: "hi-008",
-    title: "Python Christmas Tree With Blinking Lights on Your Phone",
+    title: "Python Christmas Card on Your iPhone",
     video: "", // YouTube link once the video is live
     thumb: "assets/hi-008.jpg",
-    blurb: "The finished tree.py from the video. Stuck on a line? Download it, then run it in Termux with: python tree.py",
+    blurb: "The finished card.py from the video. Stuck on a line? Download it, then run it in iSH with: python3 card.py",
     files: [
-      { id: "tree-py", name: "tree.py", desc: "The whole Christmas tree script, ready to run in Termux. Stop it with Ctrl+C.", href: "files/hi-008/tree.py" },
+      { id: "card-py", name: "card.py", desc: "The whole Christmas card script, ready to run in iSH. Stop it with Ctrl+C.", href: "files/hi-008/card.py" },
     ],
   },
   {
     id: "hi-007",
-    title: "Countdown Timer Web Page on Your Android Phone",
+    title: "Python Christmas Tree With Blinking Lights on Your Phone",
     video: "", // YouTube link once the video is live
     thumb: "assets/hi-007.jpg",
-    blurb: "The finished countdown page from the video. Stuck on a line? Download it and open it in Acode.",
+    blurb: "The finished tree.py from the video. Stuck on a line? Download it, then run it in Termux with: python tree.py",
     files: [
-      { id: "index-html", name: "index.html", desc: "The whole countdown page: HTML, CSS and JavaScript in one file. Change the date line to count down to anything.", href: "files/hi-007/index.html" },
+      { id: "tree-py", name: "tree.py", desc: "The whole Christmas tree script, ready to run in Termux. Stop it with Ctrl+C.", href: "files/hi-007/tree.py" },
     ],
   },
   {
