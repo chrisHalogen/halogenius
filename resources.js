@@ -33,7 +33,7 @@ window.RESOURCES = [
   {
     id: "hi-008",
     title: "Python Christmas Card on Your iPhone",
-    video: "", // YouTube link once the video is live
+    video: "https://youtu.be/aix2Yy2L9UE",
     thumb: "assets/hi-008.jpg",
     blurb: "The finished card.py from the video. Stuck on a line? Download it, then run it in iSH with: python3 card.py",
     files: [
@@ -43,7 +43,7 @@ window.RESOURCES = [
   {
     id: "hi-007",
     title: "Python Christmas Tree With Blinking Lights on Your Phone",
-    video: "", // YouTube link once the video is live
+    video: "https://youtu.be/VkK9g2I8lKc",
     thumb: "assets/hi-007.jpg",
     blurb: "The finished tree.py from the video. Stuck on a line? Download it, then run it in Termux with: python tree.py",
     files: [
