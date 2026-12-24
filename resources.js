@@ -32,6 +32,21 @@ window.RESOURCES = [
     ],
   },
   {
+    id: "hi-019",
+    title: "Build a REST API on Your iPhone (Python and Flask)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-019.jpg",
+    blurb: "A phone-size sheet with every command and what each error means, plus the code from the video after every step.",
+    files: [
+      { id: "movie-api-on-iphone-sheet", name: "Movie API on iPhone sheet", desc: "Every command to copy, and thirteen common errors, each with its fix. Sized to read on a phone.", href: "files/hi-019/movie-api-on-iphone-sheet.pdf" },
+      { id: "step-2-movies-json", name: "movies.json (step 2)", desc: "The list of movies, if you don't want to type it. Save it as movies.json.", href: "files/hi-019/step-2-movies.json" },
+      { id: "step-3-app-py", name: "app.py after step 3", desc: "The first answer: every movie. Save it as app.py.", href: "files/hi-019/step-3-app.py" },
+      { id: "step-4-app-py", name: "app.py after step 4", desc: "Now with filters: genre and minutes.", href: "files/hi-019/step-4-app.py" },
+      { id: "step-5-app-py", name: "app.py after step 5", desc: "Now it picks one movie for you.", href: "files/hi-019/step-5-app.py" },
+      { id: "step-6-app-py", name: "app.py after step 6", desc: "The finished API. It also takes new movies and saves them.", href: "files/hi-019/step-6-app.py" },
+    ],
+  },
+  {
     id: "hi-018",
     title: "Build a REST API With Python on Your Android Phone",
     video: "", // YouTube link once the video is live
@@ -41,6 +56,23 @@ window.RESOURCES = [
       { id: "curl-card", name: "Curl commands for your API", desc: "Read, add, change and delete with curl, what each number means, and how to fix the common errors. Sized to read on a phone.", href: "files/hi-018/curl-commands-for-your-api.pdf" },
       { id: "every-step", name: "every-step.txt", desc: "The working code after every step. Something broke? Compare your step with it, line by line.", href: "files/hi-018/every-step.txt" },
       { id: "app-py", name: "app.py", desc: "The finished books API, with all four methods.", href: "files/hi-018/app.py" },
+    ],
+  },
+  {
+    id: "hi-017",
+    title: "Build a Python Website on Your iPhone (Flask)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-017.jpg",
+    blurb: "A phone-size sheet to open your site another day and fix common errors, plus the code from the video after every step.",
+    files: [
+      { id: "flask-on-iphone-sheet", name: "Flask on iPhone sheet", desc: "Open your site again, fix the page that stays white, and fix ten common errors. Has the location line to copy. Sized to read on a phone.", href: "files/hi-017/flask-on-iphone-sheet.pdf" },
+      { id: "step-2-app-py", name: "app.py after step 2", desc: "The smallest website. Save it as app.py.", href: "files/hi-017/step-2-app.py" },
+      { id: "step-4-app-py", name: "app.py after step 4", desc: "A different quote for every day.", href: "files/hi-017/step-4-app.py" },
+      { id: "step-5-app-py", name: "app.py after step 5", desc: "The same site, now with a real HTML page.", href: "files/hi-017/step-5-app.py" },
+      { id: "step-5-index-html", name: "index.html after step 5", desc: "The page. Save it as index.html, in a folder called templates beside app.py.", href: "files/hi-017/step-5-index.html" },
+      { id: "step-6-index-html", name: "index.html after step 6", desc: "The same page with its design.", href: "files/hi-017/step-6-index.html" },
+      { id: "step-7-app-py", name: "app.py after step 7", desc: "The finished Python file, with the random quote.", href: "files/hi-017/step-7-app.py" },
+      { id: "step-7-index-html", name: "index.html after step 7", desc: "The finished page, with the link to a random quote.", href: "files/hi-017/step-7-index.html" },
     ],
   },
   {
