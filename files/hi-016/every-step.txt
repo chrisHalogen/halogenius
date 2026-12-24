@@ -1,0 +1,174 @@
+YOUR FIRST FLASK WEBSITE ON YOUR ANDROID PHONE
+The working code after every step. Find your step, and compare it with yours, line by line.
+Only the files that change in a step are shown. Spaces at the start of a line matter in Python.
+
+==============================================
+AFTER STEP 2: Write the smallest website
+==============================================
+
+----- app.py -----
+
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "Hello from my phone!"
+
+==============================================
+AFTER STEP 4: Use a real page
+==============================================
+
+----- app.py -----
+
+from flask import Flask
+from flask import render_template
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return render_template("index.html")
+
+----- templates/index.html -----
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width">
+<title>My Notes</title>
+</head>
+<body>
+<h1>My Notes</h1>
+</body>
+</html>
+
+==============================================
+AFTER STEP 5: Show a list
+==============================================
+
+----- app.py -----
+
+from flask import Flask
+from flask import render_template
+
+app = Flask(__name__)
+notes = ["Buy data", "Call Mum"]
+
+@app.route("/")
+def home():
+    return render_template("index.html", notes=notes)
+
+----- templates/index.html -----
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width">
+<title>My Notes</title>
+</head>
+<body>
+<h1>My Notes</h1>
+{% for note in notes %}
+<p>{{ note }}</p>
+{% endfor %}
+</body>
+</html>
+
+==============================================
+AFTER STEP 6: Add a form
+==============================================
+
+----- templates/index.html -----
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width">
+<title>My Notes</title>
+</head>
+<body>
+<h1>My Notes</h1>
+<form action="/add" method="post">
+<input name="note" required>
+<button>Save</button>
+</form>
+{% for note in notes %}
+<p>{{ note }}</p>
+{% endfor %}
+</body>
+</html>
+
+==============================================
+AFTER STEP 7: Catch the note
+==============================================
+
+----- app.py -----
+
+from flask import Flask
+from flask import render_template
+from flask import redirect, request
+
+app = Flask(__name__)
+notes = []
+
+@app.route("/")
+def home():
+    return render_template("index.html", notes=notes)
+
+@app.post("/add")
+def add():
+    notes.append(request.form["note"])
+    return redirect("/")
+
+==============================================
+AFTER STEP 8: Keep the notes
+==============================================
+
+----- app.py -----
+
+from pathlib import Path
+from flask import Flask
+from flask import render_template
+from flask import redirect, request
+
+app = Flask(__name__)
+file = Path("notes.txt")
+file.touch()
+
+@app.route("/")
+def home():
+    notes = file.read_text().splitlines()
+    return render_template("index.html", notes=notes)
+
+@app.post("/add")
+def add():
+    with file.open("a") as f:
+        f.write(request.form["note"] + "\n")
+    return redirect("/")
+
+==============================================
+AFTER STEP 9: Make it yours
+==============================================
+
+----- templates/index.html -----
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width">
+<title>My Notes</title>
+</head>
+<body style="background:#fff4e0; font:22px Arial">
+<h1>My Notes</h1>
+<form action="/add" method="post">
+<input name="note" required>
+<button>Save</button>
+</form>
+{% for note in notes %}
+<p>{{ note }}</p>
+{% endfor %}
+</body>
+</html>
+

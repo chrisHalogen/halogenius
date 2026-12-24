@@ -22,6 +22,19 @@ window.RESOURCES = [
     ],
   },
   {
+    id: "hi-016",
+    title: "Your First Flask Website on Your Android Phone",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-016.jpg",
+    blurb: "A phone-size guide to the errors you can meet in Flask, plus the code from the video after every step.",
+    files: [
+      { id: "flask-errors", name: "Flask errors on your phone", desc: "Fifteen errors in the words you see on your screen, each with its fix. Sized to read on a phone.", href: "files/hi-016/flask-errors-on-your-phone.pdf" },
+      { id: "every-step", name: "every-step.txt", desc: "The working code after every step. Something broke? Compare your step with it, line by line.", href: "files/hi-016/every-step.txt" },
+      { id: "app-py", name: "app.py", desc: "The finished Python file: two routes, and notes that stay saved.", href: "files/hi-016/app.py" },
+      { id: "index-html", name: "index.html", desc: "The finished page. It goes in a folder called templates, beside app.py.", href: "files/hi-016/index.html" },
+    ],
+  },
+  {
     id: "hi-014",
     title: "CSS Flexbox and Grid on Your Android Phone",
     video: "", // YouTube link once the video is live
