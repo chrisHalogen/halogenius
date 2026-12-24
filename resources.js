@@ -35,6 +35,18 @@ window.RESOURCES = [
     ],
   },
   {
+    id: "hi-015",
+    title: "Build a Portfolio Website on Your iPhone (CSS Grid and Flexbox)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-015.jpg",
+    blurb: "A phone-size guide: find the picture that looks like your screen and get the fix. Plus both files of the portfolio page.",
+    files: [
+      { id: "card-grid-guide", name: "Card grid guide", desc: "Common mistakes as pictures, each with its fix, the grid line explained, and the colour codes to copy. Sized to read on a phone.", href: "files/hi-015/card-grid-guide.pdf" },
+      { id: "index-html", name: "index.html", desc: "The words of the page. Download it into Edhita, or check your code against it.", href: "files/hi-015/index.html" },
+      { id: "style-css", name: "style.css", desc: "The finished design: colours, the card grid and the flexbox menu.", href: "files/hi-015/style.css" },
+    ],
+  },
+  {
     id: "hi-014",
     title: "CSS Flexbox and Grid on Your Android Phone",
     video: "", // YouTube link once the video is live
@@ -44,6 +56,19 @@ window.RESOURCES = [
       { id: "which-layout-line", name: "Which layout line do I need?", desc: "Seven layouts with a picture of each: find the one you want and copy the lines. Sized to read on a phone.", href: "files/hi-014/which-layout-line-do-i-need.pdf" },
       { id: "starter-html", name: "starter.html", desc: "The recipe page with its words and colours, before any flexbox or grid. Start here at step 4.", href: "files/hi-014/starter.html" },
       { id: "index-html", name: "index.html", desc: "The finished recipe page: flexbox and grid in one file. Check your code against it.", href: "files/hi-014/index.html" },
+    ],
+  },
+  {
+    id: "hi-011",
+    title: "How to Code on Your iPhone: HTML, CSS and JavaScript (Free Editor)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-011.jpg",
+    blurb: "A fix-it sheet for when something does not work, plus the three files of the tip calculator from the video.",
+    files: [
+      { id: "fix-it-sheet", name: "Tip calculator fix-it sheet", desc: "Find what you see on your screen and get the fix. Includes the three keyboard switches and all the code to compare.", href: "files/hi-011/tip-calculator-fix-it-sheet.pdf" },
+      { id: "index-html", name: "index.html", desc: "The page: the boxes you type in.", href: "files/hi-011/index.html" },
+      { id: "style-css", name: "style.css", desc: "The look: colours, spacing and the green answer box.", href: "files/hi-011/style.css" },
+      { id: "app-js", name: "app.js", desc: "The maths: it adds the tip and splits the bill as you type.", href: "files/hi-011/app.js" },
     ],
   },
   {

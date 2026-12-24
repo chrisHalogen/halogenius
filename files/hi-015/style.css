@@ -1,0 +1,32 @@
+body {
+margin: 0;
+padding: 16px;
+background: #0f172a;
+color: white;
+font-family: sans-serif;
+}
+a {
+color: #5eead4;
+}
+#work {
+display: grid;
+gap: 12px;
+grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+.card {
+background: #1e293b;
+border-radius: 12px;
+padding: 12px;
+height: 90px;
+}
+.big {
+grid-column: 1 / -1;
+background: #0f766e;
+}
+nav {
+display: flex;
+gap: 16px;
+}
+nav b {
+margin-right: auto;
+}
