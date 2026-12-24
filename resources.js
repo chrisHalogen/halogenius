@@ -22,6 +22,18 @@ window.RESOURCES = [
     ],
   },
   {
+    id: "hi-018",
+    title: "Build a REST API With Python on Your Android Phone",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-018.jpg",
+    blurb: "Every curl command for your API on one phone-size card, with the answer to expect and the fix for each error. Plus the code after every step.",
+    files: [
+      { id: "curl-card", name: "Curl commands for your API", desc: "Read, add, change and delete with curl, what each number means, and how to fix the common errors. Sized to read on a phone.", href: "files/hi-018/curl-commands-for-your-api.pdf" },
+      { id: "every-step", name: "every-step.txt", desc: "The working code after every step. Something broke? Compare your step with it, line by line.", href: "files/hi-018/every-step.txt" },
+      { id: "app-py", name: "app.py", desc: "The finished books API, with all four methods.", href: "files/hi-018/app.py" },
+    ],
+  },
+  {
     id: "hi-016",
     title: "Your First Flask Website on Your Android Phone",
     video: "", // YouTube link once the video is live
