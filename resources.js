@@ -13,7 +13,7 @@ window.RESOURCES = [
   {
     id: "hi-010",
     title: "Countdown to Any Date on Your iPhone",
-    video: "", // YouTube link once the video is live
+    video: "https://youtu.be/WN5ojIZBkwk",
     thumb: "assets/hi-010.jpg",
     blurb: "The finished countdown page from the video. Stuck on a line? Download it and check your code against it, line by line.",
     files: [
@@ -23,7 +23,7 @@ window.RESOURCES = [
   {
     id: "hi-009",
     title: "Countdown Timer Web Page on Your Android Phone",
-    video: "", // YouTube link once the video is live
+    video: "https://youtu.be/gOH4jqS7AuI",
     thumb: "assets/hi-009.jpg",
     blurb: "The finished countdown page from the video. Stuck on a line? Download it and open it in Acode.",
     files: [
