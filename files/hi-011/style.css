@@ -1,0 +1,20 @@
+body {
+background: #e6f4ea;
+color: #14532d;
+font-family: sans-serif;
+padding: 12px;
+}
+input {
+display: block;
+width: 100%;
+box-sizing: border-box;
+font-size: 20px;
+padding: 8px;
+margin-bottom: 12px;
+}
+#result {
+background: #14532d;
+color: white;
+padding: 12px;
+border-radius: 12px;
+}
