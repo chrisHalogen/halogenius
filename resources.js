@@ -11,6 +11,18 @@ window.SITE = {
 
 window.RESOURCES = [
   {
+    id: "hi-014",
+    title: "CSS Flexbox and Grid on Your Android Phone",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-014.jpg",
+    blurb: "A phone-size guide to pick the right layout lines, plus the recipe page from the video: a starter file and the finished page.",
+    files: [
+      { id: "which-layout-line", name: "Which layout line do I need?", desc: "Seven layouts with a picture of each: find the one you want and copy the lines. Sized to read on a phone.", href: "files/hi-014/which-layout-line-do-i-need.pdf" },
+      { id: "starter-html", name: "starter.html", desc: "The recipe page with its words and colours, before any flexbox or grid. Start here at step 4.", href: "files/hi-014/starter.html" },
+      { id: "index-html", name: "index.html", desc: "The finished recipe page: flexbox and grid in one file. Check your code against it.", href: "files/hi-014/index.html" },
+    ],
+  },
+  {
     id: "hi-010",
     title: "Countdown to Any Date on Your iPhone",
     video: "https://youtu.be/WN5ojIZBkwk",
