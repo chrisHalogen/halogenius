@@ -11,6 +11,16 @@ window.SITE = {
 
 window.RESOURCES = [
   {
+    id: "hi-022",
+    title: "How to Install Termux and Python on Android",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-022.jpg",
+    blurb: "A phone-size card for when an install is blocked, Termux shows an error, or you want to leave the Play Store version without losing files.",
+    files: [
+      { id: "termux-setup-and-rescue-card", name: "Termux setup and rescue card", desc: "Blocked installs by phone brand, Termux errors with their fixes, and how to save your files before you switch. Sized to read on a phone.", href: "files/hi-022/termux-setup-and-rescue-card.pdf" },
+    ],
+  },
+  {
     id: "hi-020",
     title: "Control Your Android Phone With Python",
     video: "", // YouTube link once the video is live
@@ -68,6 +78,26 @@ window.RESOURCES = [
       { id: "which-layout-line", name: "Which layout line do I need?", desc: "Seven layouts with a picture of each: find the one you want and copy the lines. Sized to read on a phone.", href: "files/hi-014/which-layout-line-do-i-need.pdf" },
       { id: "starter-html", name: "starter.html", desc: "The recipe page with its words and colours, before any flexbox or grid. Start here at step 4.", href: "files/hi-014/starter.html" },
       { id: "index-html", name: "index.html", desc: "The finished recipe page: flexbox and grid in one file. Check your code against it.", href: "files/hi-014/index.html" },
+    ],
+  },
+  {
+    id: "hi-013",
+    title: "How to Add a Work Email to Your iPhone (Gmail App)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-013.jpg",
+    blurb: "A phone-size card for when you're looking at Gmail's server screens and don't know what to type.",
+    files: [
+      { id: "iphone-gmail-work-email-card", name: "Work email settings card", desc: "A message to ask for your settings, server names for common hosts, a checklist for each Gmail screen, and a fix for each error. Sized to read on a phone.", href: "files/hi-013/iphone-gmail-work-email-card.pdf" },
+    ],
+  },
+  {
+    id: "hi-012",
+    title: "How to Add a Work Email to Gmail on Android (Step by Step)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-012.jpg",
+    blurb: "A phone-size card for when Gmail guesses your email server and you need to know if it's right.",
+    files: [
+      { id: "android-gmail-work-email-card", name: "Work email settings card (Android)", desc: "A message to ask for your settings, server names for common hosts, a checklist for each Gmail screen, where to fix the password later, and a fix for each error. Sized to read on a phone.", href: "files/hi-012/android-gmail-work-email-card.pdf" },
     ],
   },
   {
