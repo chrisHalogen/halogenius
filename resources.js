@@ -11,6 +11,17 @@ window.SITE = {
 
 window.RESOURCES = [
   {
+    id: "hi-020",
+    title: "Control Your Android Phone With Python",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-020.jpg",
+    blurb: "Twelve commands that make your Android phone do things, on one card, plus the finished battery.py from the video.",
+    files: [
+      { id: "termux-api-command-card", name: "Termux:API command card", desc: "Twelve commands to copy: speak, notify, vibrate, flashlight and more, with the fix when one hangs. Sized to read on a phone.", href: "files/hi-020/termux-api-command-card.pdf" },
+      { id: "battery-py", name: "battery.py", desc: "The whole program from the video. Check your lines against it.", href: "files/hi-020/battery.py" },
+    ],
+  },
+  {
     id: "hi-014",
     title: "CSS Flexbox and Grid on Your Android Phone",
     video: "", // YouTube link once the video is live
