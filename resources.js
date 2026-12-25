@@ -11,6 +11,18 @@ window.SITE = {
 
 window.RESOURCES = [
   {
+    id: "hi-021",
+    title: "Make Your Own Android Home Screen Buttons With Python (Termux)",
+    video: "", // YouTube link once the video is live
+    thumb: "assets/hi-021.jpg",
+    blurb: "All five home screen buttons from the video to copy, three more to try, and what to do when a button does nothing. Plus note.py and timer.py.",
+    files: [
+      { id: "android-button-sheet", name: "Android button sheet", desc: "Set up once, the five buttons to copy, three more to try, and a fix for every button that does nothing. Sized to read on a phone.", href: "files/hi-021/android-button-sheet.pdf" },
+      { id: "note-py", name: "note.py", desc: "The Note button's script from the video. Save it in your home folder.", href: "files/hi-021/note.py" },
+      { id: "timer-py", name: "timer.py", desc: "The Timer button's script from the video. Save it in your home folder.", href: "files/hi-021/timer.py" },
+    ],
+  },
+  {
     id: "hi-022",
     title: "How to Install Termux and Python on Android",
     video: "", // YouTube link once the video is live
