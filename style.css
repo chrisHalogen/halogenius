@@ -64,3 +64,5 @@ footer { display: flex; flex-wrap: wrap; gap: 20px; padding: 32px 20px 48px; bor
   .btn.small { text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .group-head::after { transition: none; } }
+.doc { max-width: 760px; padding-top: 24px; padding-bottom: 32px; }
+.doc h2 { margin-top: 1.4em; }
